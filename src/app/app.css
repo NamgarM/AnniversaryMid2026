@@ -1,0 +1,87 @@
+
+.page-wrapper {
+  align-items: baseline; 
+  justify-content: end;
+  background-color: #fed6e4;
+ }
+
+.panel-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #fed6e4;
+  margin: 0;
+}
+
+.button-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+}
+
+/* Panel */
+.panel-color {
+  width: 100%;
+  max-width: 280px;
+  height: 400px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.panel-heading {
+  color: #dd82a2;
+  font-family: 'Segoe UI', Tahoma, Verdana, Geneva, Tahoma, sans-serif;
+  font-size: clamp(0.5rem, 5vw, 1.5rem);
+  text-align: center;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Mascot */
+.panel-mascot {
+  width: auto;
+  height: 100%;
+  max-height: 150px;
+}
+
+
+/* Button */
+.base-button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  background-color: #fdc1d6;
+  color: #faf5f7;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+  .base-button:hover {
+    transform: scale(1.05);
+    background-color: #ebb4c7;
+  }
+
+.external-button {
+  position: absolute;
+  margin-top: 0px;
+  padding: 10px 25px;
+  background-color: #fdc1d6;
+  color: #faf5f7;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
